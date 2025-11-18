@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: cbt-backend
+    env: docker
+    dockerfilePath: backend/Dockerfile
+    plan: free
+  - type: web
+    name: cbt-frontend
+    env: docker
+    dockerfilePath: frontend/Dockerfile
+    plan: free
